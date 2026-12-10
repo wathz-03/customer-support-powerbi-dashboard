@@ -14,7 +14,7 @@ High-level operational command center tracking overall ticket intake, backlog di
 ### 2. SLA & Customer Insights
 Deep-dive operational view analyzing open vs. pending ticket queues, net resolution duration, monthly ticket seasonality, and customer age brackets[cite: 16].
 
-![SLA & Customer Insights](images/sla-customer-insights.png)
+![SLA & Customer Insights](images/sla-customer-insight.png)
 
 ---
 
